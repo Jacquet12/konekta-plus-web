@@ -1,0 +1,81 @@
+<section class="auth-page">
+  <div class="auth-card">
+    <h1>Criar conta</h1>
+    <p class="subtitle">
+      Crie seu perfil e comece a participar da comunidade.
+    </p>
+
+    <form (ngSubmit)="submit()">
+
+      <div class="field">
+        <label for="email">E-mail</label>
+        <input
+          id="email"
+          type="email"
+          placeholder="seu@email.com"
+          [(ngModel)]="request.email"
+          name="email"
+          required
+        />
+      </div>
+
+      <div class="field">
+        <label for="password">Senha</label>
+        <input
+          id="password"
+          type="password"
+          placeholder="Mínimo 8 caracteres"
+          [(ngModel)]="request.password"
+          name="password"
+          required
+        />
+
+        <div class="strength" [ngClass]="passwordStrength">
+          @if (passwordStrength === 'weak') {
+            Senha fraca
+          }
+          @if (passwordStrength === 'medium') {
+            Senha média
+          }
+          @if (passwordStrength === 'strong') {
+            Senha forte
+          }
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="confirmPassword">Confirmar senha</label>
+        <input
+          id="confirmPassword"
+          type="password"
+          placeholder="Repita a senha"
+          [(ngModel)]="confirmPassword"
+          name="confirmPassword"
+          required
+        />
+
+        <small class="error" *ngIf="confirmPassword && !passwordsMatch">
+          As senhas não conferem
+        </small>
+      </div>
+
+      <button
+        class="btn btn-primary btn-full"
+        type="submit"
+        [disabled]="loading"
+      >
+        {{ loading ? 'Salvando...' : 'Salvar' }}
+      </button>
+
+      <p class="error" *ngIf="error">
+        {{ error }}
+      </p>
+
+      <p class="switch">
+        Já tem conta?
+        <a routerLink="/auth/login">Entrar</a>
+      </p>
+
+    </form>
+  </div>
+</section>

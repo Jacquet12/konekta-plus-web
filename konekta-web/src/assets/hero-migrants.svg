@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f766e" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity=".18"/>
+    </linearGradient>
+
+    <radialGradient id="glow" cx="35%" cy="25%" r="70%">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" />
+    </filter>
+  </defs>
+
+  <!-- base -->
+  <rect width="1600" height="900" fill="#0b1220"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+
+  <!-- abstract waves -->
+  <path d="M0,650 C250,540 450,760 700,640 C970,510 1150,730 1600,580 L1600,900 L0,900 Z"
+        fill="url(#g1)" opacity=".9"/>
+
+  <path d="M0,560 C270,450 450,650 720,540 C990,430 1150,620 1600,490"
+        fill="none" stroke="#14b8a6" stroke-opacity=".30" stroke-width="6"/>
+
+  <path d="M0,595 C270,485 450,685 720,575 C990,465 1150,655 1600,525"
+        fill="none" stroke="#ffffff" stroke-opacity=".10" stroke-width="4"/>
+
+  <!-- globe outline (minimal) -->
+  <g transform="translate(1060 290)" opacity=".9">
+    <circle cx="0" cy="0" r="175" fill="none" stroke="#e2e8f0" stroke-opacity=".14" stroke-width="3"/>
+    <ellipse cx="0" cy="0" rx="175" ry="65" fill="none" stroke="#e2e8f0" stroke-opacity=".10" stroke-width="3"/>
+    <ellipse cx="0" cy="0" rx="65" ry="175" fill="none" stroke="#e2e8f0" stroke-opacity=".08" stroke-width="3"/>
+    <path d="M-175 0 H175" stroke="#e2e8f0" stroke-opacity=".12" stroke-width="3"/>
+    <path d="M0 -175 V175" stroke="#e2e8f0" stroke-opacity=".08" stroke-width="3"/>
+    <circle cx="-55" cy="-45" r="6" fill="#14b8a6" opacity=".9"/>
+    <circle cx="80" cy="35" r="6" fill="#14b8a6" opacity=".9"/>
+    <circle cx="-110" cy="70" r="6" fill="#14b8a6" opacity=".7"/>
+  </g>
+
+  <!-- community silhouettes (simple, inclusive) -->
+  <g transform="translate(200 620)">
+    <g opacity=".9">
+      <!-- person 1 -->
+      <circle cx="140" cy="60" r="30" fill="#e2e8f0" opacity=".25"/>
+      <path d="M95 210 C95 155 120 120 140 120 C160 120 185 155 185 210 Z" fill="#e2e8f0" opacity=".18"/>
+      <!-- person 2 -->
+      <circle cx="250" cy="55" r="32" fill="#e2e8f0" opacity=".28"/>
+      <path d="M200 210 C200 150 225 118 250 118 C275 118 300 150 300 210 Z" fill="#e2e8f0" opacity=".20"/>
+      <!-- person 3 -->
+      <circle cx="360" cy="62" r="28" fill="#e2e8f0" opacity=".22"/>
+      <path d="M320 210 C320 158 340 125 360 125 C380 125 400 158 400 210 Z" fill="#e2e8f0" opacity=".16"/>
+      <!-- accent -->
+      <path d="M60 220 H460" stroke="#14b8a6" stroke-opacity=".25" stroke-width="8" filter="url(#soft)"/>
+    </g>
+  </g>
+</svg>

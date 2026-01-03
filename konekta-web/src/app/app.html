@@ -1,0 +1,44 @@
+<header class="topbar">
+  <div class="brand" routerLink="/">Konekta<span>+</span></div>
+
+  <nav class="nav">
+    <a routerLink="/feed">Explorar</a>
+    <a routerLink="/auth/login">Entrar</a>
+    <a routerLink="/auth/register" class="btn btn-primary">Criar conta</a>
+  </nav>
+</header>
+
+<main class="page">
+  <router-outlet></router-outlet>
+</main>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <h3>Konekta<span>+</span></h3>
+      <p>
+        Apoio e informação confiável para migrantes,
+        promovendo conexão, acolhimento e comunidade.
+      </p>
+    </div>
+
+    <nav class="footer-nav" aria-label="Links institucionais">
+      <h4>Institucional</h4>
+      <a>Sobre</a>
+      <a>Comunidade</a>
+      <a>Contato</a>
+      <a>Privacidade</a>
+    </nav>
+    <nav class="footer-nav" aria-label="Links da comunidade">
+      <h4>Comunidade</h4>
+      <a>Perguntas</a>
+      <a>Pessoas ativas</a>
+      <a>Mapa global</a>
+    </nav>
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 <strong>Konekta+</strong>. Todos os direitos reservados.
+  </div>
+</footer>
+
